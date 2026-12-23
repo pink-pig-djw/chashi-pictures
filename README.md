@@ -2,14 +2,14 @@
 
 一个人和一只猫猫酱，用代码和 Blender 拍的短片。
 
-成片都在 [Releases](https://github.com/pink-pig-djw/chashi-pictures/releases/latest) 里，点文件名就能下载。
+成片都在 [films](films) 文件夹里，点下面的链接就能下载。
 
 | 片名 | 类型 | 片长 | 画面 | 下载 |
 |---|---|---|---|---|
-| 《今天不冷》 | 2D 手绘风讽刺动画 | 1:27 | 1920×1080，30 fps | [not-cold.mp4](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/not-cold.mp4) |
-| 《爱国套餐》 | 2D 套色印刷风讽刺动画 | 1:39 | 1920×1080，30 fps | [无配音版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/patriot-combo.mp4)、[配音版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/patriot-combo-voiced.mp4) |
-| 《影斩》 | 3D 刀战 | 1:12 | 1920×816，24 fps | [shadow-duel.mp4](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/shadow-duel.mp4) |
-| 《谢幕》 | 3D 枪战 | 2:03 | 1920×816，24 fps | [高清版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/curtain-call.mp4)、[手机版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/curtain-call-mobile.mp4) |
+| 《今天不冷》 | 2D 手绘风讽刺动画 | 1:27 | 1920×1080，30 fps | [not-cold.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/not-cold.mp4) |
+| 《爱国套餐》 | 2D 套色印刷风讽刺动画 | 1:39 | 1920×1080，30 fps | [无配音版](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/patriot-combo.mp4)、[配音版](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/patriot-combo-voiced.mp4) |
+| 《影斩》 | 3D 刀战 | 1:12 | 1920×816，24 fps | [shadow-duel.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/shadow-duel.mp4) |
+| 《谢幕》 | 3D 枪战 | 2:03 | 1920×816，24 fps | [curtain-call.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/curtain-call.mp4) |
 
 ## 《今天不冷》
 
