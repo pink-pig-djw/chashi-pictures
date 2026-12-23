@@ -1,0 +1,45 @@
+# 茶室映画 Chashi Pictures
+
+一个人和一只猫猫酱，用代码和 Blender 拍的短片。
+
+成片都在 [Releases](https://github.com/pink-pig-djw/chashi-pictures/releases/latest) 里，点文件名就能下载。
+
+| 片名 | 类型 | 片长 | 画面 | 下载 |
+|---|---|---|---|---|
+| 《今天不冷》 | 2D 手绘风讽刺动画 | 1:27 | 1920×1080，30 fps | [not-cold.mp4](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/not-cold.mp4) |
+| 《爱国套餐》 | 2D 套色印刷风讽刺动画 | 1:39 | 1920×1080，30 fps | [无配音版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/patriot-combo.mp4)、[配音版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/patriot-combo-voiced.mp4) |
+| 《影斩》 | 3D 刀战 | 1:12 | 1920×816，24 fps | [shadow-duel.mp4](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/shadow-duel.mp4) |
+| 《谢幕》 | 3D 枪战 | 2:03 | 1920×816，24 fps | [高清版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/curtain-call.mp4)、[手机版](https://github.com/pink-pig-djw/chashi-pictures/releases/download/v1.0/curtain-call-mobile.mp4) |
+
+## 《今天不冷》
+
+冬至那天，日记本上写下「今天冷」。可是在这座城市里，「冷」是个不能说的字。
+
+![人群在雪里排队](stills/not-cold-1.jpg)
+![日记被改成今天不冷](stills/not-cold-2.jpg)
+
+## 《爱国套餐》
+
+一盒火柴，一擦就着。今天抵制棉衣，明天抵制咖啡。取材自 2021 年 3 月的「新疆棉」抵制风波，人物和情节均为虚构。
+
+![火柴人的直播大会](stills/patriot-combo-1.jpg)
+![烧完之后](stills/patriot-combo-2.jpg)
+
+## 《影斩》
+
+着火的戏台，月下的屋顶，两个用刀的人。
+
+![戏台对刀](stills/shadow-duel-1.jpg)
+![屋顶月夜](stills/shadow-duel-2.jpg)
+
+## 《谢幕》 Curtain Call
+
+废弃的歌剧院里，雾岛凛和白石澪为一只银盒，打了最后一场。
+
+![保险柜里的银盒](stills/curtain-call-1.jpg)
+![舞台上的枪战](stills/curtain-call-2.jpg)
+
+## 怎么做的
+
+- 两部 2D 动画：画面、配乐和音效都由代码生成。
+- 两部 3D 短片：Blender 搭景和渲染，角色模型用 Tripo 生成，部分动作来自 Mixamo。
