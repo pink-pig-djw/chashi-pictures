@@ -10,6 +10,7 @@
 | 《爱国套餐》 | 2D 套色印刷风讽刺动画 | 1:39 | 1920×1080，30 fps | [无配音版](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/patriot-combo.mp4)、[配音版](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/patriot-combo-voiced.mp4) |
 | 《影斩》 | 3D 刀战 | 1:12 | 1920×816，24 fps | [shadow-duel.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/shadow-duel.mp4) |
 | 《谢幕》 | 3D 枪战 | 2:03 | 1920×816，24 fps | [curtain-call.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/curtain-call.mp4) |
+| 《上海》 | 3D 机械沙盘片头 | 1:51 | 1920×816，24 fps | [shanghai.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/shanghai.mp4) |
 
 ## 《今天不冷》
 
@@ -39,7 +40,15 @@
 ![保险柜里的银盒](stills/curtain-call-1.jpg)
 ![舞台上的枪战](stills/curtain-call-2.jpg)
 
+## 《上海》
+
+走马灯一亮，外滩、陆家嘴、南浦大桥、石库门一样一样从木头地图里升起来。镜头一路飞到郊区，最后只剩一扇窗。致敬《权力的游戏》片头。
+
+![陆家嘴和外滩隔江相对](stills/shanghai-1.jpg)
+![全城亮灯](stills/shanghai-2.jpg)
+
 ## 怎么做的
 
 - 两部 2D 动画：画面、配乐和音效都由代码生成。
-- 两部 3D 短片：Blender 搭景和渲染，角色模型用 Tripo 生成，部分动作来自 Mixamo。
+- 《影斩》《谢幕》：Blender 搭景和渲染，角色模型用 Tripo 生成，部分动作来自 Mixamo。
+- 《上海》：整座城由代码在 Blender 里搭建，音效由代码合成。配乐是《权力的游戏》主题曲（作曲 Ramin Djawadi），版权归原权利人所有。
