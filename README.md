@@ -11,6 +11,7 @@
 | 《影斩》 | 3D 刀战 | 1:12 | 1920×816，24 fps | [shadow-duel.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/shadow-duel.mp4) |
 | 《谢幕》 | 3D 枪战 | 2:03 | 1920×816，24 fps | [curtain-call.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/curtain-call.mp4) |
 | 《上海》 | 3D 机械沙盘片头 | 1:51 | 1920×816，24 fps | [shanghai.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/shanghai.mp4) |
+| 《退潮》 | 3D 灾难片 | 1:00 | 1920×816，24 fps | [ebb-tide.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/ebb-tide.mp4) |
 
 ## 《今天不冷》
 
@@ -47,8 +48,16 @@
 ![陆家嘴和外滩隔江相对](stills/shanghai-1.jpg)
 ![全城亮灯](stills/shanghai-2.jpg)
 
+## 《退潮》 Ebb Tide
+
+黄浦江忽然见了底，货轮歪在泥里，鸟都往西飞。然后，地平线上多了一条白线。
+
+![浪头漫过上海中心](stills/ebb-tide-1.jpg)
+![海面上只剩一截塔尖](stills/ebb-tide-2.jpg)
+
 ## 怎么做的
 
 - 两部 2D 动画：画面、配乐和音效都由代码生成。
 - 《影斩》《谢幕》：Blender 搭景和渲染，角色模型用 Tripo 生成，部分动作来自 Mixamo。
 - 《上海》：整座城由代码在 Blender 里搭建，音效由代码合成。配乐是《权力的游戏》主题曲（作曲 Ramin Djawadi），版权归原权利人所有。
+- 《退潮》：城市、海浪和雨都由代码在 Blender 里生成，配乐和音效是原创，由代码写成。
