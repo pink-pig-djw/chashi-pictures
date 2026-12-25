@@ -12,6 +12,7 @@
 | 《谢幕》 | 3D 枪战 | 2:03 | 1920×816，24 fps | [curtain-call.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/curtain-call.mp4) |
 | 《上海》 | 3D 机械沙盘片头 | 1:51 | 1920×816，24 fps | [shanghai.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/shanghai.mp4) |
 | 《退潮》 | 3D 灾难片 | 1:00 | 1920×816，24 fps | [ebb-tide.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/ebb-tide.mp4) |
+| 《圣诞快乐》 | 3D 圣诞短片 | 1:41 | 1920×1080，24 fps | [merry-christmas.mp4](https://github.com/pink-pig-djw/chashi-pictures/raw/main/films/merry-christmas.mp4) |
 
 ## 《今天不冷》
 
@@ -55,9 +56,17 @@
 ![浪头漫过上海中心](stills/ebb-tide-1.jpg)
 ![海面上只剩一截塔尖](stills/ebb-tide-2.jpg)
 
+## 《圣诞快乐》 Merry Christmas
+
+一只系着红丝带的金色铃铛，从书房的圣诞树旁出发，穿过毛线雪原、姜饼城堡、雪夜小镇和极光下的水晶城，最后停在一扇亮着灯的窗前。
+
+![雪夜小镇的圣诞树](stills/merry-christmas-1.jpg)
+![窗前的圣诞快乐](stills/merry-christmas-2.jpg)
+
 ## 怎么做的
 
 - 两部 2D 动画：画面、配乐和音效都由代码生成。
 - 《影斩》《谢幕》：Blender 搭景和渲染，角色模型用 Tripo 生成，部分动作来自 Mixamo。
 - 《上海》：整座城由代码在 Blender 里搭建，音效由代码合成。配乐是《权力的游戏》主题曲（作曲 Ramin Djawadi），版权归原权利人所有。
 - 《退潮》：城市、海浪和雨都由代码在 Blender 里生成，配乐和音效是原创，由代码写成。
+- 《圣诞快乐》：场景由代码在 Blender 里搭建和渲染，配乐用代码合成，旋律取自公有领域的圣诞歌曲。
